@@ -1,7 +1,7 @@
 
 ## Branch Naming Convention
 
-* `issue번호.수정할내용`
+* `issue번호.수정할내용(optional)`
   * 예
     * issue101
     * issue123.time_to_event
@@ -13,3 +13,4 @@
   * 이슈 내용에 대해 간략하게 설명
   * snake_case
   * 선택사항
+* 이슈 없이 수정하는 것은 지양
