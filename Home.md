@@ -8,3 +8,4 @@
 
 [Architecture Decision Records 작성 방법](https://github.com/linewalks/dev-common/wiki/ADR-%EC%9E%91%EC%84%B1-%EB%B0%A9%EB%B2%95)
 
+[README 메뉴얼](https://github.com/linewalks/dev-common/wiki/%EC%BD%94%EB%93%9C-%EB%A6%AC%EB%B7%B0-%EA%B7%9C%EC%B9%99)
