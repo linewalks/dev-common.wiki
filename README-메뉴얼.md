@@ -49,7 +49,8 @@ _TODO: 실행 방법 및 사용 방법에 대한 설명을 작성합니다._
 
 
 ## Custom Section(Optional)
-_TODO: 프로젝트 관련되어 추가되는 섹션._
+_TODO: 프로젝트 관련되어 추가되는 섹션. ex) Test_
+
 
 ## Links
 _TODO: 프로젝트 관련된 자료들의 링크를 추가합니다._
