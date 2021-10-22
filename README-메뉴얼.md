@@ -25,7 +25,7 @@ _TODO: 프로젝트 설치를 위한 전제 과정들을 작성합니다._
 2. Yarn 설치
 * [yarn](https://classic.yarnpkg.com/en/docs/install#debian-stable) - 프로젝트에 필요한 패키지를 설치 하도록 돕는 패키지 매니저이다.
 
-### Installation
+#### Installation
 _TODO: 프로젝트를 설치하는 과정들을 작성합니다._
 1. Clone the repo
    ```sh
