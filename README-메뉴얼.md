@@ -27,15 +27,15 @@ _TODO: 프로젝트 설치를 위한 전제 과정들을 작성합니다._
 
 #### Installation
 _TODO: 프로젝트를 설치하는 과정들을 작성합니다._
-1. Clone the repo
+1. Clone the repo.
    ```sh
    > git clone https://github.com/linewalks/Project-Name.git
    ```
-2. Install NPM packages
+2. Install NPM packages.
    ```sh
    > npm install
    ```
-3. Enter your API in `config.js`
+3. Enter your API in `config.js`.
    ```js
    const API_KEY = 'ENTER YOUR API';
    ```
