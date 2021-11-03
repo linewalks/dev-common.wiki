@@ -60,4 +60,4 @@ _TODO: 프로젝트 관련된 자료들의 링크를 추가합니다._
 ## Contact
 _TODO: 프로젝트 관리자의 이름과 이메일을 입력합니다._
 
-Your Name - your_id@linewalks.com
+* Your Name - your_id@linewalks.com
