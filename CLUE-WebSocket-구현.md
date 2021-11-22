@@ -18,6 +18,8 @@
 * Socket 필요 페이지 Wrapper
     * withSocket(SomePage, socketURL)
     * 소켓에 자동 연결 후, 로그인 요청
+* Handling Connection
+  * 연결 끊길시 자동으로 재연결 요청
 * Socket Event Handler
     * 각 페이지에서 필요한 응답해야할 메세지 핸들러 정의할 수 있게
     * socket.addEventHandler(‘S2C.COMPARISON_ADD_COHORT’, handleAddCohort)
