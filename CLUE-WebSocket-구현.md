@@ -25,6 +25,25 @@
     * socket.addEventHandler(‘S2C.COMPARISON_ADD_COHORT’, handleAddCohort)
 
 ### BE
+```python
+
+@socket.handler('C2S.COMPARISON_ADD_COHORT')
+def comparison_add_cohort(data):
+  # do something
+  dasima.exchanger.send_message(
+    {
+      name: "S2C.COMPARISON_ADD_COHORT",
+      data: {}
+    },
+    "broadcast_to_room"
+  )
+
+@dasima.exchanger.subscribe("broadcast_to_room")
+def comparison_broadcast_to_room(name, data):
+  # 누구한테 보낼지 확인해서 정하기
+  socket.emit(name, data)
+  
+```
 * Socket과 사용자 매칭
     * 메세지가 어느 소켓에서 왔는지에 따라 보낸 사용자 특정 가능하게
     * 매번 jwt 체크할 필요 없음
