@@ -27,7 +27,7 @@
 ### BE
 ```python
 
-@socket.handler('C2S.COMPARISON_ADD_COHORT')
+@socket.handler("C2S.COMPARISON_ADD_COHORT")
 def comparison_add_cohort(data):
   # do something
   dasima.exchanger.send_message(
