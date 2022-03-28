@@ -1,0 +1,25 @@
+## 개요
+
+* [lw-jenkins](https://github.com/linewalks/lw-jenkins)를 라이브러리로 이용합니다.
+* 각 Repository별로 폴더를 하나씩 만듭니다.
+  * 해당 폴더 밑에 용에 따라서 배포, 테스트 등으로 나눕니다.
+* Back-end API Server
+  * 내부 자동 배포 (develop, main)
+  * 자동 테스트 (모든 branch)
+  * 테스트 커버리지 추출 (develop)
+
+### 공통
+* 라이브러리 import
+```groovy
+@Library('Google-Chat-Notification') _gcn
+@Library('lw-jenkins') _lw
+```
+
+### Back-end API Server
+
+#### 내부 자동 배포
+```groovy
+node {
+  backend.autoDeployInternal('Repository Name')
+}
+```
