@@ -20,8 +20,14 @@
   * 해당 프로젝트의 repository URL
 ![image](https://user-images.githubusercontent.com/4845289/160318802-56540fb1-319e-4095-9eb7-68099569705c.png)
 
+* REMOTE_HOST_MAIN, REMOTE_HOST_DEVELOP
+  * 배포될 HOST 주소 (내부 자동 배포)
+  * 여러 REPO를 묶어서 상위 폴더에서 설정 가능
+* REMOTE_PROJECT_FOLDER_MAIN, REMOTE_PROJECT_FOLDER_DEVELOP
+  * 배포될 HOST의 작업 주소 (내부 자동배포)
+  * 여러 REPO를 묶어서 상위 폴더에서 설정 가능
 
-* 라이브러리 import
+#### 라이브러리 import
 ```groovy
 @Library('Google-Chat-Notification') _gcn
 @Library('lw-jenkins') _lw
