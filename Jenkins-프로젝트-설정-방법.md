@@ -40,7 +40,7 @@
 ### Back-end API Server
 
 #### 공통 설정
-* config files 설정
+* **Config files**
   * {ProjectName}_{branch}.cfg
     * API 실행시 사용할 cfg 파일
   * {ProjectName}_{branch}.test.cfg
@@ -56,7 +56,7 @@
 COPY src/requirements.txt .
 COPY src .
 ```
-  * docker-compose.{ProjectName}.yml
+    * docker-compose.{ProjectName}.yml
     * docker-compose.yml 파일
     * 파일 내에 `${IMAGE_NAME}` 변수를 이용해 빌드된 것을 자동으로 활용할 수 있게 작성
 ```yml
@@ -66,7 +66,7 @@ clue_connect:
   entrypoint: bash bin/run_server.sh
 ```
 
-* Credentials
+* **Credentials**
   * remote-host-ssh-main, remote-host-ssh-develop
     * 내부 자동 배포시, 사용할 ssh 계정 정보
   * google_chat_bot_url
