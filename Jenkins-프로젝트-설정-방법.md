@@ -29,6 +29,18 @@
 
 ### Back-end API Server
 
+#### 공통 설정
+* config files 설정
+  * {ProjectName}_{branch}.cfg
+    * API 실행시 사용할 cfg 파일
+  * Dockerfile
+    * Dockerbuild 시 사용할 도커파일
+    * 소스코드를 복사하는 경로는 `src`로 고정
+```
+COPY src/requirements.txt .
+COPY src .
+```
+
 #### 내부 자동 배포
 ```groovy
 node {
