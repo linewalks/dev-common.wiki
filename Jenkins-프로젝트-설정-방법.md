@@ -70,10 +70,10 @@ clue_connect:
 #### 내부 자동 배포
 ##### Folder Properties
 * REMOTE_HOST_MAIN, REMOTE_HOST_DEVELOP
-  * 배포될 HOST 주소 (내부 자동 배포)
+  * 배포될 HOST 주소
   * 여러 REPO를 묶어서 상위 폴더에서 설정 가능
 * REMOTE_PROJECT_FOLDER_MAIN, REMOTE_PROJECT_FOLDER_DEVELOP
-  * 배포될 HOST의 작업 주소 (내부 자동배포)
+  * 배포될 HOST의 작업 주소
   * 여러 REPO를 묶어서 상위 폴더에서 설정 가능
 
 ##### Credentials
@@ -84,6 +84,25 @@ clue_connect:
 ```groovy
 node {
   backend.autoDeployInternal('Repository Name')
+}
+```
+
+#### 외부 배포 (ssh)
+
+##### Folder Properties
+* REMOTE_HOST_{DeployName}
+  * 배포될 HOST 주소
+  * 여러 REPO를 묶어서 상위 폴더에서 설정 가능
+* REMOTE_PROJECT_FOLDER_{DeployName}
+  * 배포될 HOST의 작업 주소
+  * 여러 REPO를 묶어서 상위 폴더에서 설정 가능
+
+##### Jenkinsfile
+```groovy
+@Library('Google-Chat-Notification') _gcn
+@Library('lw-jenkins') _lw
+node {
+  backend.deployExternal('Repository Name', 'DeployName like ncloud') 
 }
 ```
 
