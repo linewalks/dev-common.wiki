@@ -40,25 +40,28 @@
 ### Back-end API Server
 
 #### 공통 설정
-* **Config files**
-  * {ProjectName}_{branch}.cfg
-    * API 실행시 사용할 cfg 파일
-  * {ProjectName}_{branch}.test.cfg
-    * test용 cfg가 필요하다면 설정
-    * 현재 branch는 develop만 가능
-  * pytest_{branch}.ini
-    * test용 pytest.ini가 필요하다면 설정
-    * 현재 branch는 develop만 가능
-  * Dockerfile
-    * Docker build 시 사용할 도커파일
-    * 소스코드를 복사하는 경로는 `src`로 고정
+
+##### Config files
+* {ProjectName}_{branch}.cfg
+  * API 실행시 사용할 cfg 파일
+* {ProjectName}_{branch}.test.cfg
+  * test용 cfg가 필요하다면 설정
+  * 현재 branch는 develop만 가능
+* pytest_{branch}.ini
+  * test용 pytest.ini가 필요하다면 설정
+  * 현재 branch는 develop만 가능
+* Dockerfile
+  * Docker build 시 사용할 도커파일
+  * 소스코드를 복사하는 경로는 `src`로 고정
 ```dockerfile
 COPY src/requirements.txt .
 COPY src .
 ```
-    * docker-compose.{ProjectName}.yml
-    * docker-compose.yml 파일
-    * 파일 내에 `${IMAGE_NAME}` 변수를 이용해 빌드된 것을 자동으로 활용할 수 있게 작성
+
+* docker-compose.{ProjectName}.yml
+  * docker-compose.yml 파일
+  * 파일 내에 `${IMAGE_NAME}` 변수를 이용해 빌드된 것을 자동으로 활용할 수 있게 작성
+
 ```yml
 clue_connect:
   container_name: ${IMAGE_NAME}
@@ -66,11 +69,11 @@ clue_connect:
   entrypoint: bash bin/run_server.sh
 ```
 
-* **Credentials**
-  * remote-host-ssh-main, remote-host-ssh-develop
-    * 내부 자동 배포시, 사용할 ssh 계정 정보
-  * google_chat_bot_url
-    * 알림이 갈 구글 챗 봇 정보
+##### Credentials
+* remote-host-ssh-main, remote-host-ssh-develop
+  * 내부 자동 배포시, 사용할 ssh 계정 정보
+* google_chat_bot_url
+  * 알림이 갈 구글 챗 봇 정보
 
 #### 내부 자동 배포
 ```groovy
