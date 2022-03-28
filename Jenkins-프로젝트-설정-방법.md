@@ -62,6 +62,12 @@ clue_connect:
   entrypoint: bash bin/run_server.sh
 ```
 
+* Credentials
+  * remote-host-ssh-main, remote-host-ssh-develop
+    * 내부 자동 배포시, 사용할 ssh 계정 정보
+  * google_chat_bot_url
+    * 알림이 갈 구글 챗 봇 정보
+
 #### 내부 자동 배포
 ```groovy
 node {
