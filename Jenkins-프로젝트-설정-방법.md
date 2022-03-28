@@ -24,12 +24,6 @@
 
 * REPO_URL
   * 해당 프로젝트의 repository URL
-* REMOTE_HOST_MAIN, REMOTE_HOST_DEVELOP
-  * 배포될 HOST 주소 (내부 자동 배포)
-  * 여러 REPO를 묶어서 상위 폴더에서 설정 가능
-* REMOTE_PROJECT_FOLDER_MAIN, REMOTE_PROJECT_FOLDER_DEVELOP
-  * 배포될 HOST의 작업 주소 (내부 자동배포)
-  * 여러 REPO를 묶어서 상위 폴더에서 설정 가능
 
 #### 라이브러리 import
 ```groovy
@@ -70,12 +64,23 @@ clue_connect:
 ```
 
 ##### Credentials
-* remote-host-ssh-main, remote-host-ssh-develop
-  * 내부 자동 배포시, 사용할 ssh 계정 정보
 * google_chat_bot_url
   * 알림이 갈 구글 챗 봇 정보
 
 #### 내부 자동 배포
+##### Folder Properties
+* REMOTE_HOST_MAIN, REMOTE_HOST_DEVELOP
+  * 배포될 HOST 주소 (내부 자동 배포)
+  * 여러 REPO를 묶어서 상위 폴더에서 설정 가능
+* REMOTE_PROJECT_FOLDER_MAIN, REMOTE_PROJECT_FOLDER_DEVELOP
+  * 배포될 HOST의 작업 주소 (내부 자동배포)
+  * 여러 REPO를 묶어서 상위 폴더에서 설정 가능
+
+##### Credentials
+* remote-host-ssh-main, remote-host-ssh-develop
+  * 내부 자동 배포시, 사용할 ssh 계정 정보
+
+##### Jenkinsfile
 ```groovy
 node {
   backend.autoDeployInternal('Repository Name')
