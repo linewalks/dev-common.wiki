@@ -14,9 +14,10 @@
 ### 공통
 
 #### Folder Properties 설정
+* 해당 Folder > Configure > Folder Properties
 
-해당 Folder > Configure > Folder Properties
-
+* REPO_URL
+  * 해당 프로젝트의 repository URL
 
 
 * 라이브러리 import
