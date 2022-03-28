@@ -34,11 +34,20 @@
   * {ProjectName}_{branch}.cfg
     * API 실행시 사용할 cfg 파일
   * Dockerfile
-    * Dockerbuild 시 사용할 도커파일
+    * Docker build 시 사용할 도커파일
     * 소스코드를 복사하는 경로는 `src`로 고정
-```
+```dockerfile
 COPY src/requirements.txt .
 COPY src .
+```
+  * docker-compose.{ProjectName}.yml
+    * docker-compose.yml 파일
+    * 파일 내에 `${IMAGE_NAME}` 변수를 이용해 빌드된 것을 자동으로 활용할 수 있게 작성
+```yml
+clue_connect:
+  container_name: ${IMAGE_NAME}
+  image: "${IMAGE_NAME}:latest"
+  entrypoint: bash bin/run_server.sh
 ```
 
 #### 내부 자동 배포
