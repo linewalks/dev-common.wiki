@@ -33,6 +33,12 @@
 * config files 설정
   * {ProjectName}_{branch}.cfg
     * API 실행시 사용할 cfg 파일
+  * {ProjectName}_{branch}.test.cfg
+    * test용 cfg가 필요하다면 설정
+    * 현재 branch는 develop만 가능
+  * pytest_{branch}.ini
+    * test용 pytest.ini가 필요하다면 설정
+    * 현재 branch는 develop만 가능
   * Dockerfile
     * Docker build 시 사용할 도커파일
     * 소스코드를 복사하는 경로는 `src`로 고정
@@ -54,5 +60,17 @@ clue_connect:
 ```groovy
 node {
   backend.autoDeployInternal('Repository Name')
+}
+```
+
+#### 테스트 커버리지 추출
+```groovy
+node {
+  backend.testCoverage(
+    'Repository Name'
+    'develop',    // Branch 이름
+    false,        // test cfg 필요 여부
+    true          // pytest.ini 필요 여부
+  )
 }
 ```
