@@ -13,6 +13,12 @@
 
 ### 공통
 
+#### Global Properties 설정
+* 새로 Jenkins 세팅할때만 해당
+* Manage Jenkins > Configure System > Global properties
+  * DOCKER_REGISTRY_URL
+  * 내부 도커 레지스트리 URl 설정 예: `http://192.168.0.21:5000`
+
 #### Folder Properties 설정
 * 해당 Folder > Configure > Folder Properties
 
