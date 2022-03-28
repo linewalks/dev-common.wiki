@@ -24,8 +24,6 @@
 
 * REPO_URL
   * 해당 프로젝트의 repository URL
-![image](https://user-images.githubusercontent.com/4845289/160318802-56540fb1-319e-4095-9eb7-68099569705c.png)
-
 * REMOTE_HOST_MAIN, REMOTE_HOST_DEVELOP
   * 배포될 HOST 주소 (내부 자동 배포)
   * 여러 REPO를 묶어서 상위 폴더에서 설정 가능
