@@ -97,6 +97,10 @@ node {
   * 배포될 HOST의 작업 주소
   * 여러 REPO를 묶어서 상위 폴더에서 설정 가능
 
+##### Credentials
+* remote-host-ssh-{repoName}
+  * 배포시, 사용할 ssh 계정 정보
+
 ##### Jenkinsfile
 ```groovy
 @Library('Google-Chat-Notification') _gcn
